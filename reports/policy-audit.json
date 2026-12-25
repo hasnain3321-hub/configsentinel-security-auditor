@@ -1,0 +1,20 @@
+{
+  "status": "BLOCKED",
+  "findings": [
+    {
+      "control": "debug",
+      "severity": "HIGH",
+      "status": "FAIL"
+    },
+    {
+      "control": "tls_enabled",
+      "severity": "HIGH",
+      "status": "FAIL"
+    },
+    {
+      "control": "authentication",
+      "severity": "HIGH",
+      "status": "FAIL"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "debug": false,
+  "tls_enabled": true,
+  "authentication": true
+}

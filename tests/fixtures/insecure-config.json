@@ -1,0 +1,7 @@
+{
+  "environment": "production",
+  "debug": true,
+  "tls_enabled": false,
+  "authentication": false,
+  "log_level": "DEBUG"
+}
