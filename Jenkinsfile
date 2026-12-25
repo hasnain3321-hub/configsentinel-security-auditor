@@ -8,7 +8,7 @@ pipeline {
     stages {
         stage('Security Verification') {
             steps {
-                sh 'bash scripts/config-verify.sh'
+                sh 'mkdir -p reports/configsentinel && bash scripts/config-verify.sh'
             }
         }
 
