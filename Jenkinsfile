@@ -1,13 +1,11 @@
 pipeline {
     agent any
 
-    stages {
-        stage('Checkout') {
-            steps {
-                checkout scm
-            }
-        }
+    options {
+        skipDefaultCheckout(false)
+    }
 
+    stages {
         stage('Security Verification') {
             steps {
                 sh 'bash scripts/config-verify.sh'
@@ -28,7 +26,6 @@ pipeline {
         success {
             echo 'ConfigSentinel security gate passed'
         }
-
         failure {
             echo 'Security verification failed'
         }
